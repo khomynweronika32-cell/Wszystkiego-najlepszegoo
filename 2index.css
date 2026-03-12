@@ -1,0 +1,18 @@
+body{
+    background-color: #ef93c1;
+}
+h1{
+    color: hotpink;
+    text-align: center;
+    
+}
+ 
+ .zdjecia{
+    width: 100%;
+    text-align: center;
+}
+
+.zdjecia img{
+    margin: 10px;
+    
+}

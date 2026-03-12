@@ -1,0 +1,22 @@
+/* 1html */
+body {
+background-color: #ef93c1;
+}
+h1 {
+    color: #ef93c1;
+    font-size: 100px;
+}
+/* tutaj */
+ input,button {
+    display:block;
+    margin: 0 auto;
+}
+/*już nie */
+
+/* 3html */
+div #id-blablabla {
+background-color: #ef93c1;
+}
+img {
+    text-align: center;
+}
